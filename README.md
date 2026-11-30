@@ -20,7 +20,7 @@ Run prompts on Groq models, benchmark them side by side, and log calls from your
 
 ## Live Demo
 
-Try the deployed app: **https://llm-tracker-one.vercel.app/**
+Try the deployed app: **(https://llm-tracker-snowy.vercel.app/)**
 
 Create an account, open the Playground, and run your first prompt to see latency, token usage and cost in real time.
 
